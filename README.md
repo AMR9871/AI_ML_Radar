@@ -39,4 +39,8 @@ Machine Learning in simple words is described as a subset of Artificial Intellig
 <br>
 **10)TINY MACHINE LEARNING (TinyML)**
 <br>
+**11)QUANTUM MACHINE LEARNING**
+<br>
+**12)AGENTIC MACHINE LEARNING**
+<br>
 Author - AMISH M RAO
