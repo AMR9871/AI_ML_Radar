@@ -16,7 +16,7 @@ Machine Learning in simple words is described as a subset of Artificial Intellig
 **3)REINFORCEMENT LEARNING**
 <br>
 
-# There are some other types of ML which is not know to everyone: #
+# Some other types of ML which is not know to everyone: #
 <br>
 
 **1)SEMI SUPERVISED LEARNING**
