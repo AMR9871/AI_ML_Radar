@@ -1,4 +1,4 @@
-# ML_BASICS #
+# AI & ML Radar #
 This is my first git repository.
 
 ## What is Machine Learning?
