@@ -1,45 +1,45 @@
 # ML_BASICS #
 This is my first git repository.
-<br>
-**What is Machine Learning?**
-<br>
+
+## What is Machine Learning?
+
 Machine Learning in simple words is described as a subset of Artificial Intelligence, where data is fed into the machine with which it learns from the input data and predicts the output.
-<br>
-# Types Of Machine Learning Include : #
-<br>
 
-**1)SUPERVISED LEARNING**
-<br>
-**2)UNSUPERVISED LEARNING**
-<br>
-**3)REINFORCEMENT LEARNING**
-<br>
+### Core Types of Machine Learning
 
-# Some other types of ML which is not know to everyone: #
-<br>
+1. **Supervised Learning**
+2. **Unsupervised Learning**
+3. **Reinforcement Learning**
 
-**1)SEMI SUPERVISED LEARNING**
-<br>
-**2)SELF SUPERVISED LEARNING**
-<br>
-**3)INVERSE REINFORCEMENT LEARNING**
-<br>
-**4)AUTOMATED MACHINE LEARNING (AutoML)**
-<br>
-**5)ADVERSARIAL MACHINE LEARNING**
-<br>
-**6)ENSEMBLE LEARNING**
-<br>
-**7)MACHINE UNLEARNING**
-<br>
-**8)META LEARNING**
-<br>
-**9)FEDERATED LEARNING**
-<br>
-**10)TINY MACHINE LEARNING (TinyML)**
-<br>
-**11)QUANTUM MACHINE LEARNING**
-<br>
-**12)AGENTIC MACHINE LEARNING**
-<br>
+## Other Machine Learning Paradigms
+
+1. **Semi-Supervised Learning**
+2. **Self-Supervised Learning**
+3. **Inverse Reinforcement Learning**
+4. **Automated Machine Learning (AutoML)**
+5. **Adversarial Machine Learning**
+6. **Ensemble Learning**
+7. **Machine Unlearning**
+8. **Meta-Learning**
+9. **Federated Learning**
+10. **Tiny Machine Learning (TinyML)**
+11. **Quantum Machine Learning**
+12. **Agentic Machine Learning**
+
+## Agentic AI Engineering Landscape
+
+1. **Prompt Engineering**
+2. **Context Engineering**
+3. **Memory Engineering**
+4. **Skills Engineering**
+5. **Loop Engineering**
+6. **Eval Engineering**
+7. **Harness Engineering**
+8. **Graph / Orchestration Engineering**
+9. **Guardrail / Security Engineering**
+10. **Inference Engineering**
+11. **Observability Engineering (Agent/LLM Ops)**
+12. **Spec-Driven / Platform (SDLC) Harness Engineering**
+
+
 Author - AMISH M RAO
