@@ -1,4 +1,9 @@
 # AI & ML Radar
+<p align="center">
+  <a href="https://github.com">
+    <img src="./assets/ai-radar.svg" alt="AI and ML Radar" width="680" />
+  </a>
+</p>
 
 A continuously updated radar of Machine Learning paradigms, Generative AI shifts, and emerging AI engineering disciplines.
 
