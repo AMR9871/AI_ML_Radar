@@ -1,6 +1,5 @@
-# AI & ML Radar
 <p align="center">
-  <img src="./assets/radar-logo.svg" alt="AI & ML Radar" width="150" />
+  <img src="./assets/ai-radar.svg" alt="AI & ML Radar" width="150" />
 </p>
 
 <h1 align="center">AI & ML Radar</h1>
