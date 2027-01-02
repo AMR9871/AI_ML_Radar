@@ -4,6 +4,7 @@ A continuously updated radar of Machine Learning paradigms, Generative AI shifts
 
 ## Table of Contents
 * [Machine Learning Landscape](#machine-learning-landscape)
+* [Deep Learning Landscape](#deep-learning-landscape)
 * [Generative AI Engineering Landscape](#generative-ai-engineering-landscape)
 * [Agentic AI Engineering Landscape](#agentic-ai-engineering-landscape)
 * [AI Security Engineering Landscape](#ai-security-engineering-landscape)
@@ -33,6 +34,23 @@ A continuously updated radar of Machine Learning paradigms, Generative AI shifts
 14. **Tiny Machine Learning (TinyML)** (Running ultra-low-power ML models on microcontrollers and edge hardware)
 15. **Quantum Machine Learning** (Leveraging quantum algorithms and hardware to accelerate ML computations)
 16. **Agentic Machine Learning** (Autonomous systems that combine ML models with planning, memory, and tool execution)
+
+---
+
+## Deep Learning Landscape
+
+1. **Convolutional Neural Networks (CNNs)** (Spatial feature extraction for computer vision, image segmentation, and object detection)
+2. **Recurrent Neural Networks (RNNs, LSTMs & GRUs)** (Sequential modeling for time-series forecasting, speech, and temporal data)
+3. **Transformer Architectures** (Self-attention networks powering modern language, vision, and multimodal foundation models)
+4. **State-Space Models (SSMs & Mamba)** (Linear-time sequence architectures designed for ultra-long context efficiency)
+5. **Mixture of Experts (MoE)** (Sparse routing architectures that activate specialized sub-networks per token to scale capacity efficiently)
+6. **Diffusion & Flow-Matching Models** (Iterative denoising and continuous normalizing flows for image, video, and audio generation)
+7. **Generative Adversarial Networks (GANs) & VAEs** (Adversarial and variational latent-space architectures for synthesis and anomaly detection)
+8. **Autoencoders & Representation Learning** (Compressing high-dimensional inputs into dense latent embeddings for reconstruction and retrieval)
+9. **Geometric Deep Learning** (Extending neural networks to non-Euclidean data like graphs, 3D meshes, and manifolds)
+10. **Physics-Informed Neural Networks (PINNs)** (Embedding differential equations and physical laws directly into neural network loss functions)
+11. **Spiking Neural Networks (SNNs)** (Event-driven, brain-inspired architectures optimized for ultra-low-power neuromorphic hardware)
+12. **Deep Reinforcement Learning (DRL)** (Combining deep neural function approximation with RL for high-dimensional control and decision-making)
 
 ---
 
